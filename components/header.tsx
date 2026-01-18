@@ -41,12 +41,11 @@ export function Header() {
               Navas Newsroom
             </span>
           </Link>
-          {/* Go to Site Button */}
           <a
             href="https://navas.ae"
             target="_blank"
             rel="noopener noreferrer"
-            className="px-4 py-2 bg-gradient-to-r from-blue-600 to-blue-700 text-white rounded-lg font-semibold hover:shadow-lg hover:from-blue-700 hover:to-blue-800 transition-all"
+            className="max-[420px]:hidden px-4 py-2 max-[600px]:px-2 max-[600px]:text-sm bg-gradient-to-r from-blue-600 to-blue-700 text-white rounded-lg font-semibold hover:shadow-lg hover:from-blue-700 hover:to-blue-800 transition-all"
           >
             Go to Site
           </a>

@@ -1,0 +1,26 @@
+# Robots.txt for Navas Newsroom
+# Allow all bots to crawl the site
+
+User-agent: *
+Allow: /
+
+# Specific rules for Googlebot
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+# Specific rules for Bingbot
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Disallow crawling of common unnecessary paths
+Disallow: /admin
+Disallow: /api
+Disallow: /*.json$
+Disallow: /?*utm_source
+Disallow: /?*utm_medium
+Disallow: /?*utm_campaign
+
+# Sitemap location
+Sitemap: https://newsroom.navas.ae/sitemap.xml

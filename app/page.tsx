@@ -4,6 +4,7 @@ import { useState, useEffect } from "react"
 import Link from "next/link"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
+import type { Metadata } from "next"
 
 interface Article {
   id: number
@@ -28,6 +29,7 @@ interface ApiResponse {
 const ITEMS_PER_PAGE = 12
 const API_BASE_URL = "https://back.navas.ae/api/news"
 const DOMAIN = "https://back.navas.ae"
+const SITE_URL = "https://newsroom.navas.ae"
 
 export default function Home() {
   const [articles, setArticles] = useState<Article[]>([])
